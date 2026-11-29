@@ -7,3 +7,5 @@ node src/cli.mjs baseline-create evalops.config.json --suite agent
 node src/cli.mjs gate evalops.config.json --out gate.json --junit junit.xml
 ```
 Gate exits 0 on success, 1 on regression or failed absolute threshold, 2 on invalid input/incompatible baseline or I/O error. JUnit is suite-level. Agent baselines must be fully passing and match expected trace suite; all current cases must pass. Deterministic and RAG comparisons reuse existing policies. Reports are not signed or proof of genuine external execution. In CI, use read-only checkout and independently trusted baseline/configuration from a protected revision; do not trust candidate changes to policies or baselines. The synthetic CI example tests mechanics, not independent regression against historical model output.
+
+See the [evaluation quickstart](evaluation-quickstart.md) for a complete synthetic run.

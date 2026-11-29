@@ -8,3 +8,5 @@ Precision uses denominator K, recall uses labeled relevant IDs, reciprocal rank 
 - https://docs.ragas.io/en/latest/concepts/metrics/available_metrics/ — retrieval and faithfulness.
 - https://mlflow.org/docs/latest/genai/eval-monitor/scorers/llm-judge/rag/ — trace-based judges.
 Decision: dependency-free Node metrics on labeled IDs, with explicitly injected semantic scoring rather than mandatory models. This is a smaller scope than those frameworks.
+
+See the [evaluation quickstart](evaluation-quickstart.md) for a complete synthetic run.
