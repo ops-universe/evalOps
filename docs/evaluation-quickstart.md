@@ -61,3 +61,9 @@ This exits 1 and reports a failed agent suite. Invalid inputs, incompatible
 baselines and I/O errors exit 2. Reports are unsigned. In CI, compare against
 reviewed, trusted baselines rather than generating them from the candidate
 revision. See [Reusable CI gates](ci-gates.md) for baseline rules.
+
+After inspecting the reports, remove the directory created by this example:
+
+```sh
+rm -r -- "${run_dir:?run the disposable-directory example first}"
+```
